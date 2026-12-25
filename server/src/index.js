@@ -36,7 +36,7 @@ async function main() {
   const repo = await initRepository();
   const { server, pubsub, close } = await createKrikbuzzApp({ repo });
 
-  server.listen(config.port, () => {
+  server.listen(config.port, '0.0.0.0', () => {
     console.log(
       `[krikbuzz-live] Server listening on http://localhost:${config.port} (instance=${config.instanceId}, db=${repo.mode}, pubsub=${pubsub.mode}, sim=${config.sim.enabled ? `${config.sim.intervalMs}ms` : 'off'})`
     );
