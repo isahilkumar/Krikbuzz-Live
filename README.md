@@ -1,5 +1,8 @@
 # Krikbuzz Live
 
+**Live Demo:** [https://krikbuzz-live-t8sd.onrender.com/](https://krikbuzz-live-t8sd.onrender.com/)  
+**Health Check:** [https://krikbuzz-live-t8sd.onrender.com/api/health](https://krikbuzz-live-t8sd.onrender.com/api/health) · **WebSocket:** `wss://krikbuzz-live-t8sd.onrender.com/ws?matchId=demo`
+
 A mobile-first, real-time cricket match centre built with **Node.js (Express + WebSockets)**, **React (Vite + PWA)**, and **MySQL 8**, featuring an always-live looping ball simulator, zero-loss reconnect replay, over predictions with live leaderboard, AI-moderated fan chat, grounded AI commentary, voice-enabled "Ask the Match", Redis pub/sub scaling, and offline PWA scorecard support.
 
 ---
