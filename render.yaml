@@ -7,7 +7,7 @@ services:
     plan: free
     region: singapore
     branch: main
-    buildCommand: npm install --prefix server && npm install --prefix client && npm run build --prefix client
+    buildCommand: npm install --prefix server --omit=dev && npm install --prefix client --include=dev && npm run build --prefix client
     startCommand: node server/src/index.js
     healthCheckPath: /api/health
     autoDeploy: true
